@@ -43,6 +43,16 @@
    Homepage customizations
    ========================================================================== */
 
+.internship-note {
+  margin: 1.5em 0;
+  padding: 0.25em 0 0.25em 1em;
+  border-left: 3px solid $link-color;
+
+  a, a:visited {
+    color: #16627a;
+  }
+}
+
 .news-box {
   position: relative;
   margin: 0.5em 0 2.5em;
@@ -92,8 +102,8 @@
   margin-right: 0.5em;
   padding: 0.05em 0.5em;
   border-radius: 4px;
-  background: $link-color;
-  color: #fff;
+  background: mix(#fff, $link-color, 80%);
+  color: #16627a;
   font-family: $monospace;
   font-size: 0.8em;
   font-weight: bold;

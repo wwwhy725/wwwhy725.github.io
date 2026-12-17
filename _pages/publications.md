@@ -12,7 +12,7 @@ author_profile: true
 {% include base_path %}
 
 {% assign pubs = site.publications | sort: "date" | reverse %}
-{% assign years = pubs | group_by_exp: "p", "p.date | date: '%Y'" %}
+{% assign years = pubs | group_by_exp: "p", "p.publication_year | default: p.date | slice: 0, 4" | sort: "name" | reverse %}
 {% for year in years %}
 <h2 class="pub-year">{{ year.name }}</h2>
 <div class="pub-list">

@@ -16,11 +16,15 @@ My research lies at the intersection of Natural Language Processing and Trustwor
 * Enhancing the multi-step reasoning abilities of language models.
 * Building advanced agentic systems capable of reflection.
 
+I’m looking for a **summer 2027 research internship**. If your team works on LLM or agent post-training, trustworthiness, or reliability, I’d love to [hear from you](mailto:{{ site.author.email }}).
+{: .internship-note}
+
 News
 ======
 
 <div class="news-box"><div class="news-scroll" markdown="1">
 
+* <span class="news-date">2026/12</span> Our paper on [Adaptive Reference Guidance (ARG)](https://arxiv.org/abs/2610.11128) for reasoning RL was accepted to **ICLR 2027**!
 * <span class="news-date">2026/10</span> Our new paper, "[Balancing Reference Guidance and Free Generation in Trajectory Rollouts for Reasoning RL](https://arxiv.org/pdf/2610.11128)", a result of my internship at **Honda Research Institute**, is now available on arXiv.
 * <span class="news-date">2026/10</span> Our new benchmark, "[DecisionRobust: Benchmarking Robustness for JEV Style Decision Models Across Text and Vision](https://arxiv.org/pdf/2610.19118)", is now available on arXiv, with a [project page](https://yifan-lan.github.io/DecisionRobust/) and [code](https://github.com/Yifan-Lan/DecisionRobust).
 * <span class="news-date">2026/09</span> Our paper, "[ProD: Progress-Aware Distillation for Mitigating Stagnation in Small Language Model Agents](https://arxiv.org/pdf/2610.19439)", was accepted to **NeurIPS 2026**! See you in Atlanta!
@@ -46,7 +50,7 @@ Selected Publications & Preprints
 Academic Service
 ======
 
-* **Conference Reviewer:** NeurIPS 2026, ICML 2026, ACL Rolling Review (January 2026, May 2025)
+* **Conference Reviewer:** ICLR 2027, AISTATS 2027, AAAI 2027, NeurIPS 2026, ICML 2026, ACL Rolling Review (January 2026, May 2025)
 * **Journal Reviewer:** Transactions on Machine Learning Research (TMLR)
 
 Contact
