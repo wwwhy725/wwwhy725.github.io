@@ -24,7 +24,7 @@ News
 
 <div class="news-box"><div class="news-scroll" markdown="1">
 
-* <span class="news-date">2026/12</span> Our paper on [Adaptive Reference Guidance (ARG)](https://arxiv.org/abs/2610.11128) for reasoning RL was accepted to **ICLR 2027**!
+* <span class="news-date">2026/12</span> Our paper, "[ARG: Balancing Reference Guidance and Free Generation in Trajectory Rollouts for Reasoning RL](https://arxiv.org/pdf/2610.11128)", was accepted to **ICLR 2027**! See you in San Francisco!
 * <span class="news-date">2026/10</span> Our new paper, "[Balancing Reference Guidance and Free Generation in Trajectory Rollouts for Reasoning RL](https://arxiv.org/pdf/2610.11128)", a result of my internship at **Honda Research Institute**, is now available on arXiv.
 * <span class="news-date">2026/10</span> Our new benchmark, "[DecisionRobust: Benchmarking Robustness for JEV Style Decision Models Across Text and Vision](https://arxiv.org/pdf/2610.19118)", is now available on arXiv, with a [project page](https://yifan-lan.github.io/DecisionRobust/) and [code](https://github.com/Yifan-Lan/DecisionRobust).
 * <span class="news-date">2026/09</span> Our paper, "[ProD: Progress-Aware Distillation for Mitigating Stagnation in Small Language Model Agents](https://arxiv.org/pdf/2610.19439)", was accepted to **NeurIPS 2026**! See you in Atlanta!
@@ -43,8 +43,11 @@ Selected Publications & Preprints
 ======
 
 {% assign selected = site.publications | where: "selected", true | sort: "date" | reverse %}
+{% assign years = selected | group_by_exp: "p", "p.publication_year | default: p.date | slice: 0, 4" | sort: "name" | reverse %}
 <div class="pub-list">
-{% for pub in selected %}{% include pub-card.html pub=pub %}{% endfor %}
+{% for year in years %}
+  {% for pub in year.items %}{% include pub-card.html pub=pub %}{% endfor %}
+{% endfor %}
 </div>
 
 Academic Service
